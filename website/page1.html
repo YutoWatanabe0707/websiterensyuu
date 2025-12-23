@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>My Website</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <header>
+      <h1>Shadowverse:World Beyoundにおける予測し対処する流れを学ぶwebサイト</h1>
+   </header>
+<style>
+  .image-box {
+    width: 100%;
+    max-width: 800px; /* お好みの最大幅 */
+    margin: 20px auto;
+    border: 1px solid #eee; /* 枠線（お好みで） */
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+  }
+  /* 説明文のスタイル */
+  .image-box figcaption {
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.6;
+    text-align: center; /* 中央寄せ */
+  }
+  .image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+  /* 説明文のスタイル */
+  .image-box figcaption {
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.6;
+    text-align: center; /* 中央寄せ */
+  }
+  
+</style>
+
+<figure class="image-box">
+  <img src="スクリーンショット 2025-12-09 122413.png" alt="画像の内容を示す短い説明">
+  
+  <figcaption>
+   相手のクラスはドラゴンで、デッキのコンセプトは疾走ドラゴンです。
+   今は自分の10ターン目で上の画像のような状況になっています。
+   自分の連携は16で手札のシエテは解放奥義を使えますが、サンダルフォンはまだ使えません。
+  </figcaption>
+</figure>
+
+<style>
+  /*　選択するボタン　*/
+  /* 全体のレイアウト */
+  .quiz-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1500px;
+    margin: 20px auto;
+  }
+
+  /* 選択肢ごとのボックス */
+  .choice-box {
+    flex: 1;
+    min-width: 250px;   /*回答のボタンの横幅*/
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  /* 見出し部分（ボタン風） */
+  .choice-box summary {
+    padding: 25px 10px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    background: #f8f9fa;
+  }
+
+  /* マウスを乗せた時 */
+  .choice-box summary:hover {
+    background: #e9ecef;
+  }
+
+  /* 【重要】開いている時のスタイル */
+  .choice-box[open] {
+    border-color: #007bff;
+    box-shadow: 0 4px 15px rgba(0,123,255,0.2);
+  }
+
+  .choice-box[open] summary {
+    background: #007bff;
+    color: white;
+  }
+
+  /* 評価メッセージのエリア */
+  .evaluation-content {
+    padding: 20px;
+    font-size: 0.9em;
+    line-height: 1.5;
+    background: white;
+    border-top: 1px solid #eee;
+  }
+</style>
+
+<style>
+  .quiz-layout {
+    max-width: 600px;
+    margin: 40px auto;
+    font-family: sans-serif;
+  }
+  /* 問題文の強調 */
+  .question-text {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d9534f; /* 注意を引く赤系 */
+    margin-bottom: 15px;
+    border-left: 5px solid #d9534f;
+    padding-left: 10px;
+  }
+  .main-img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .caption {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #666;
+    background: #fdfdfd;
+    padding: 10px;
+  }
+</style>
+
+<style>
+  .quiz-page {
+    max-width: 1000px;
+    margin: 40px auto;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+  }
+
+  /* 問題文のエリア */
+  .question-box {
+    background-color: #e3f2fd; /* 薄い青色（ここを変えると色が変わります） */
+    color: #0d47a1;            /* 濃い青色の文字 */
+    padding: 20px;
+    border-radius: 12px 12px 0 0; /* 上側だけ丸くする */
+    border-left: 8px solid #2196f3; /* 左側にアクセントの線 */
+    margin-bottom: 0;           /* 画像とくっつけるために0にする */
+  }
+
+  .question-box h2 {
+    margin: 0;
+    font-size: 1.4em;
+    line-height: 1.5;
+  }
+
+  /* 画像のエリア */
+  .main-image {
+    width: 100%;
+    display: block;
+    border: 2px solid #e3f2fd; /* 問題文と同じ色の枠線 */
+    border-radius: 0 0 12px 12px; /* 下側だけ丸くする */
+    box-sizing: border-box;
+  }
+</style>
+
+<div class="quiz-page">
+  <div class="question-box">
+    <h2>Q. 次のターンに予測できる相手の行動で危険なものは？</h2>
+  </div>
+</div>
+
+<p style="text-align:center;">選択肢を選んでください</p>
+
+<div class="quiz-container">
+  <details class="choice-box" name="q1">
+    <summary>情熱的な赤</summary>
+    <div class="evaluation-content">
+      あなたは行動力抜群！目標に向かって真っ直ぐ突き進むリーダータイプです。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>冷静な青</summary>
+    <div class="evaluation-content">
+      あなたは分析が得意な知性派。トラブルでも慌てず、的確な判断ができます。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>優しい緑</summary>
+    <div class="evaluation-content">
+      あなたは聞き上手な癒やし系。周囲を和ませる、チームに欠かせない存在です。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>自由な黄色</summary>
+    <div class="evaluation-content">
+      あなたは好奇心旺盛なアイデアマン。新しいことを発見するのが大好きです。
+    </div>
+  </details>
+</div>
+<style>
+  .simple-heading {
+    border-left: 5px solid #007bff; /* 左側の青い線 */
+    padding-left: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #c27b12;
+    margin: 20px 0 10px 0;
+  }
+</style>
+
+<div class="simple-heading">この画像について</div>
+<p>画像に隠された背景や、詳しいスペックなどの情報を紹介します。</p>
+
+<div class="quiz-page">
+  <div class="question-box">
+    <h2>Q. 上記の予測の理由を踏まえた上で対処としてよいと思うものを選びなさい</h2>
+  </div>
+</div>
+
+<div class="quiz-container">
+  <details class="choice-box" name="q1">
+    <summary>情熱的な赤</summary>
+    <div class="evaluation-content">
+      あなたは行動力抜群！目標に向かって真っ直ぐ突き進むリーダータイプです。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>冷静な青</summary>
+    <div class="evaluation-content">
+      あなたは分析が得意な知性派。トラブルでも慌てず、的確な判断ができます。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>優しい緑</summary>
+    <div class="evaluation-content">
+      あなたは聞き上手な癒やし系。周囲を和ませる、チームに欠かせない存在です。
+    </div>
+  </details>
+
+  <details class="choice-box" name="q1">
+    <summary>自由な黄色</summary>
+    <div class="evaluation-content">
+      あなたは好奇心旺盛なアイデアマン。新しいことを発見するのが大好きです。
+    </div>
+  </details>
+</div>
+
+<div class="simple-heading">この画像について</div>
+<p>画像に隠された背景や、詳しいスペックなどの情報を紹介します。</p>
+
+<style>
+  /* ボタンを中央に配置するコンテナ */
+  .button-container {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  /* ボタン自体のデザイン */
+  .next-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #4CAF50; /* ボタンの色（緑） */
+    color: white;              /* 文字の色 */
+    text-decoration: none;     /* 下線を消す */
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 30px;       /* 角を丸くしてボタンっぽく */
+    transition: 0.3s;          /* ホバー時の動きを滑らかに */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  /* マウスを乗せたときの色 */
+  .next-button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px); /* 少し浮き上がる */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  }
+</style>
+
+<div class="button-container">
+  <a href="page1.html" class="next-button">次の問題へ</a>
+</div>
+
+   <script src="scripts.js"></script>
+</body>
+</html>
